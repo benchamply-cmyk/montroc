@@ -1,0 +1,1 @@
+- Dépôt : consignes pour Claude dans `CLAUDE.md` (branches, tests, règles à ne pas casser).
